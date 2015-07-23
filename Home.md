@@ -8,7 +8,7 @@
 
 <div float align=right><a href="#top">Back to Top</a></div>
 
-Link to [Usage and Tips](https://github.com/adaptlearning/adapt-contrib-text/wiki/Usage-and-Tips)
+[Visit the page dedicated to Usage and Tips.](https://github.com/adaptlearning/adapt-contrib-text/wiki/Usage-and-Tips)
 
 ##Installation
 
